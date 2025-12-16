@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+background-color: #000;}
+li {
+   list-style: none;
+}
+.container {
+    width: 90%;
+    margin-inline: auto;
+    position: relative;
+    height: 100dvh;
+}
+.container .hdr{
+     display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.container .hdr .items{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    margin-right: 25px;
+}
+.container .the-logo img{
+    max-width:35px;
+}
+.container .items{
+    color: #fff;
+}
+.container .icons{
+display: flex;
+  position: absolute;
+    bottom: 30px;
+    left:50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+    cursor: pointer;
+}
+.container .icons img:hover{
+    transform: scale(1.09);
+}
+.container .icons  img{
+   max-width: 50px;
+}
+@media (max-width:567px) {
+    .container .icons{
+        bottom: -30px;
+    }
+}
+.container .the-contat{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 15px;
+}
+.container .the-contat .title{
+    width: 40%;
+    color: #ddd;
+}
+.container .the-contat .title p{
+    line-height: 1.6;
+    font-size: 20px;
+}
+.the-contat .title button {
+  padding: 12px 35px;
+  border-radius: 100vh;
+  border: none;
+  font-weight: 600;
+  background: #fff;
+  color: #000;
+  transition: .3s;
+  margin-top: 20px;
+}
+
+.the-contat .title button:hover {
+  transform: translateY(-3px);
+  background: #147ce5;
+}
+.container .the-contat picture{
+    min-width: 25%;
+}
+@media (max-width:567px) 
+{
+    .container .the-contat .title{
+        text-align: center;
+        width: 100%;
+    }
+    .container .the-contat picture{
+        margin: auto;
+        margin-bottom: 10px;
+    }
+}
+.container .the-contat picture img{
+    width: 180px;
+    margin-top: 10px;
+}
+.the-contat img {
+    transition: transform 0.3s, opacity 0.3s;
+}
+.the-contat img.change {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
